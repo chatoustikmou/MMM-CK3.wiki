@@ -4,7 +4,7 @@ Welcome to the **Mostly Mechanical Mods**' wiki!
 
 **Mostly Mechanical Mods** each tacle a specific mechanic, so players can pick and chose those which changes they like. This approach has been chosen over game rules, to also enhance compatibility, especially as mechanical changes require modifying vanilla files, including GUI files.
 
-**Mostly Mechanical Mods** also aims to maintain its script documented as best it can, to either :
+**Mostly Mechanical Mods** also aim to maintain its script documented as best it can, to either :
 * enable easy integration in TCs that so wish (with credits)
 * make it easier to set up compatibility patches with other mods that might modify the same vanilla files
 
